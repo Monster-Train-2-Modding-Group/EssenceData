@@ -7,13 +7,13 @@
 
 ![icon](https://raw.githubusercontent.com/Monster-Train-2-Modding-Group/EssenceData/main/icon.png)
 
-Data mod containing Essences for Units for dependencies by other mods. This mod by itself does not surface the mechanic in-game.
+Community-designed Unit Essences for all base game Monster Train 2 units. Intended as a dependency for other mods. This mod by itself does not surface the monster fusion mechanic in-game.
 
 **Example** (via the Divine Altar event from MoreEvents-Reloaded)
 
 ![icon](https://raw.githubusercontent.com/Monster-Train-2-Modding-Group/EssenceData/main/screenshot.png)
 
-If you wish to help with designing essences for the MT2 units there is a spreadsheet.
+If you wish to help with redesigning essences (currently looking at improving the existing MT1 essences) there is a spreadsheet.
 https://docs.google.com/spreadsheets/d/1lRSo0pYxt87rcTUNz7858ZSK5r8swT7mkqz8okg7jZo/edit?usp=sharing
 
 ## For Modders
