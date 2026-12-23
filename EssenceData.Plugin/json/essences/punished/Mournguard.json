@@ -39,6 +39,18 @@
   "room_modifiers": [
     {
       "id": "MonsterCelebrantSynthesis.roomModifierUpgrades0",
+      "titles": {
+        "english": "Empower",
+        "french": "Renforcement",
+        "german": "Stärken",
+        "russian": "Усиление",
+        "portuguese": "Empoderar",
+        "chinese": "赋能",
+        "spanish": "Enardecimiento",
+        "chinese_traditional": "賦能",
+        "korean": "힘 부여",
+        "japanese": "力増幅"
+      },
       "descriptions": {
         "english": "Gain +[power][attack] for every missing [secondarypower][health].",
         "french": "Octroie +[power][attack] par tranche de [secondarypower][health] manquants.",

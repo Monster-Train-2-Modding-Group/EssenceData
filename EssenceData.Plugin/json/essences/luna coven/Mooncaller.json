@@ -46,18 +46,8 @@
         "japanese": "[mooncycle]が追加で発動する。"
       },
       "name": "RoomStateModifyTriggerCount",
-      "additional_tooltips": [
-        "@MonsterMooncaller.roomModifiers0.additionalTooltips0"
-      ],
       "param_int": 1,
       "param_trigger": "on_moon_phase_shift"
-    }
-  ],
-  "additional_tooltips": [
-    {
-      "id": "MonsterMooncaller.roomModifiers0.additionalTooltips0",
-      "trigger": "on_moon_phase_shift",
-      "style": "default"
     }
   ]
 }

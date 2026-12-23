@@ -79,8 +79,8 @@
       "id": "MonsterBloatedWhelp.unitAbility.effects1",
       "name": "CardEffectSacrifice",
       "target_mode": "self",
-      "applied_vfx": "@MonsterBloatedWhelp.impactVFX",
-      "applied_to_self_vfx": "@MonsterBloatedWhelp.unitAbility.effects0.appliedToSelfVFX"
+      "target_team": "monsters",
+      "should_test": false
     }
   ],
   "vfxs": [

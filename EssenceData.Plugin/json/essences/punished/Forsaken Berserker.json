@@ -60,27 +60,14 @@
       "id": "MonsterCondemnedBerserker1.triggers0.effects0",
       "name": "CardEffectAddStatusEffectPerDevotionLevel",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "multistrike",
           "count": 1
         }
       ],
-      "additional_tooltips": [
-        "@MonsterCondemnedBerserker1.triggers0.effects0.additionalTooltips0"
-      ],
       "param_int_2": 5
-    }
-  ],
-  "additional_tooltips": [
-    {
-      "id": "MonsterCondemnedBerserker1.triggers0.effects0.additionalTooltips0",
-      "descriptions": {
-        "key": "DevotionLevel_TooltipText"
-      },
-      "titles": {
-        "key": "DevotionLevel_TooltipTitle"
-      }
     }
   ]
 }

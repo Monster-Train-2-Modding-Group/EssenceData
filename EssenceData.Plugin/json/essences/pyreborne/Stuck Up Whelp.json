@@ -25,22 +25,5 @@
       "show_description_on_cards": false,
       "ability_upgrade": "GiveAvariceWhelpAbility"
     }
-  ],
-  "cards": [
-    {
-      "id": "GiveAvariceWhelpAbility",
-      "names": {
-        "english": "Expensive Taste",
-        "french": "Goûts de luxe",
-        "german": "Teurer Geschmack",
-        "russian": "Любовь к роскоши",
-        "portuguese": "Gosto Refinado",
-        "chinese": "昂贵品味",
-        "spanish": "Gustos caros",
-        "chinese_traditional": "高貴品味",
-        "korean": "고급 취향",
-        "japanese": "高価な趣味"
-      }
-    }
   ]
 }

@@ -39,12 +39,14 @@
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@Plus3AttackSynthesis"
     },
     {
       "id": "MonsterShardsoulCarverSynthesis.triggerUpgrades0.effects1",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "armor",

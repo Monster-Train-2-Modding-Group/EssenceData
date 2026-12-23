@@ -59,7 +59,8 @@
     {
       "id": "MonsterHydraArmedHorror.triggers0.effects0",
       "name": "CardEffectRemoveEquipment",
-      "target_mode": "self"
+      "target_mode": "self",
+      "target_team": "monsters"
     }
   ]
 }

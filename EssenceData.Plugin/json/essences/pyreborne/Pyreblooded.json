@@ -36,6 +36,18 @@
         "id": "@RoomStateSelfDamagePerStatusEffectInRoom",
         "mod_reference": "Conductor"
       },
+      "titles": {
+        "english": "Empower",
+        "french": "Renforcement",
+        "german": "Stärken",
+        "russian": "Усиление",
+        "portuguese": "Empoderar",
+        "chinese": "赋能",
+        "spanish": "Enardecimiento",
+        "chinese_traditional": "賦能",
+        "korean": "힘 부여",
+        "japanese": "力増幅"
+      },
       "descriptions": {
         "english": "Has [attack] equal to [pyregel] stacks on all units.",
         "french": "A [attack] égal au nombre de piles de [pyregel] sur toutes les unités.",
@@ -47,6 +59,18 @@
         "chinese_traditional": "擁有[attack]，數值等同於所有單位身上的[pyregel]層數。",
         "korean": "모든 유닛의 [pyregel] 스택 수만큼 [attack]을 보유합니다.",
         "japanese": "すべてのユニットの[pyregel]のスタック数に等しい[attack]を持つ。"
+      },
+      "in_play_descriptions": {
+        "english": "Has [attack] equal to [pyregel] stacks on all units.<br>(+[dynamicint][attack])",
+        "french": "A [attack] égal au nombre de piles de [pyregel] sur toutes les unités. <br>(+[dynamicint][attack])",
+        "german": "Hat [attack] in Höhe der [pyregel]-Stapel aller Einheiten.<br>(+[dynamicint][attack])",
+        "russian": "Имеет [attack], равную сумме слоев [pyregel] на всех бойцах.<br>(+[dynamicint][attack])",
+        "portuguese": "Tem [attack] igual ao número de acúmulos de [pyregel] em todas as unidades.<br>(+[dynamicint][attack])",
+        "chinese": "拥有 [attack]，数值等同于所有单位身上的 [pyregel] 层数。<br>（+[dynamicint][attack]）",
+        "spanish": "Tiene [attack] igual al número de acumulaciones de [pyregel] de todas las unidades.<br>(+[dynamicint][attack])",
+        "chinese_traditional": "擁有[attack]，數值等同於所有單位身上的[pyregel]層數。<br>（+[dynamicint][attack]）",
+        "korean": "모든 유닛의 [pyregel] 스택 수만큼 [attack]을 보유합니다.<br>(+[dynamicint][attack])",
+        "japanese": "すべてのユニットの[pyregel]のスタック数に等しい[attack]を持つ。<br>（+[dynamicint][attack]）"
       },
       "param_int": 1,
       "param_int_2": 1,

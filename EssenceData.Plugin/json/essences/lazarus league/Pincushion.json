@@ -62,6 +62,7 @@
       "id": "MonsterPincushion.triggers0.effects0",
       "name": "CardEffectAddCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@Pincushion_Upgrade"
     }
   ]

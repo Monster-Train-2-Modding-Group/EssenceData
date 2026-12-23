@@ -10,18 +10,20 @@
     {
       "id": "MonsterDoubleEdgedBearerSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack] and [multistrike] [status0.power].",
-        "french": "+[bonusdamage][attack] et [multistrike] [status0.power].",
-        "german": "+[bonusdamage][attack] und [multistrike] [status0.power].",
-        "russian": "+[bonusdamage][attack] и [multistrike] [status0.power].",
-        "portuguese": "+[bonusdamage][attack] e [multistrike] [status0.power].",
-        "chinese": "+[bonusdamage][attack]，[multistrike] [status0.power]。",
-        "spanish": "+[bonusdamage][attack] y [multistrike] [status0.power].",
-        "chinese_traditional": "+[bonusdamage][attack]和[multistrike] [status0.power]。",
-        "korean": "+[bonusdamage][attack] 및 [multistrike] [status0.power].",
-        "japanese": "+[bonusdamage][attack]および[multistrike] [status0.power]。"
+        "english": "+[bonusdamage][attack], +[costreductionabs][ember], and [multistrike] [status0.power].",
+        "french": "+[bonusdamage][attack], +[costreductionabs][ember] et [multistrike] [status0.power].",
+        "german": "+[bonusdamage][attack], +[costreductionabs][ember] und [multistrike] [status0.power].",
+        "russian": "+[bonusdamage][attack], +[costreductionabs][ember] и [multistrike] [status0.power].",
+        "portuguese": "+[bonusdamage][attack], +[costreductionabs][ember] e [multistrike] [status0.power].",
+        "chinese": "+[bonusdamage][attack]，+[costreductionabs][ember]，[multistrike] [status0.power]。",
+        "spanish": "+[bonusdamage][attack], +[costreductionabs][ember] y [multistrike] [status0.power].",
+        "chinese_traditional": "+[bonusdamage][attack]、+[costreductionabs][ember]和[multistrike] [status0.power]。",
+        "korean": "+[bonusdamage][attack], +[costreductionabs][ember] 및 [multistrike] [status0.power].",
+        "japanese": "+[bonusdamage][attack]、+[costreductionabs][ember]および[multistrike] [status0.power]。"
       },
       "bonus_damage": 10,
+      "cost_reduction": -1,
+      "x_cost_reduction": -1,
       "status_effect_upgrades": [
         {
           "status": "multistrike",

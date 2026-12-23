@@ -63,18 +63,7 @@
           "status": "horde",
           "count": 4
         }
-      ],
-      "additional_tooltips": [
-        "@MonsterGenerousHost.triggers0.effects0.additionalTooltips0"
       ]
-    }
-  ],
-  "additional_tooltips": [
-    {
-      "id": "MonsterGenerousHost.triggers0.effects0.additionalTooltips0",
-      "trigger": "card_monster_played",
-      "style": "default",
-      "allow_secondary_placement": true
     }
   ]
 }

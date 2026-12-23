@@ -64,6 +64,7 @@
       "id": "MonsterSeleneAcolyte.triggers0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "conduit",

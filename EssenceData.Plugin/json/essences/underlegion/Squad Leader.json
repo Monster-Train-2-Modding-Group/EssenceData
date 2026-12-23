@@ -38,8 +38,20 @@
     {
       "id": "MonsterSquadLeader.roomModifiers0",
       "name": {
-        "id": "RoomStateSelfDamagePerStatusEffectInRoom",
+        "id": "@RoomStateSelfDamagePerStatusEffectInRoom",
         "mod_reference": "Conductor"
+      },
+      "titles": {
+        "english": "Squad Bonus",
+        "french": "Bonus d'escouade",
+        "german": "Gruppenbonus",
+        "russian": "Бонус отряда",
+        "portuguese": "Bônus de Esquadrão",
+        "chinese": "小队加成",
+        "spanish": "Bonificación de escuadrón",
+        "chinese_traditional": "小隊加成",
+        "korean": "부대 보너스",
+        "japanese": "部隊ボーナス"
       },
       "descriptions": {
         "english": "[troop] adds +[power][attack] per stack.",

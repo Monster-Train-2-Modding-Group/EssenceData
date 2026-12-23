@@ -65,6 +65,7 @@
       "id": "MonsterReformingOoze.triggers0.effects0",
       "name": "CardEffectAddCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@ReformingOoze_Upgrade"
     }
   ]

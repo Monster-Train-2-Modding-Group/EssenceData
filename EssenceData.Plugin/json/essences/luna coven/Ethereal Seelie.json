@@ -37,6 +37,18 @@
   "room_modifiers": [
     {
       "id": "MonsterEtherealSeelie.roomModifiers0",
+      "titles": {
+        "english": "Status Enhancer",
+        "french": "Amplificateur de statut",
+        "german": "Statusverbesserung",
+        "russian": "Множитель статуса",
+        "portuguese": "Melhorador de Status",
+        "chinese": "状态强化剂",
+        "spanish": "Refuerzo de estado",
+        "chinese_traditional": "狀態強化器",
+        "korean": "능력치 강화",
+        "japanese": "ステータス強化"
+      },
       "descriptions": {
         "english": "Apply +[power] stacks of [conduit] each time it is applied to this unit.",
         "french": "Applique +[power] cumuls de [conduit] chaque fois qu'il est appliqué à cette unité.",
@@ -59,21 +71,7 @@
           "count": 0
         }
       ],
-      "additional_tooltips": [
-        "@MonsterEtherealSeelie.roomModifiers0.additionalTooltips0"
-      ],
       "param_int": 2
-    }
-  ],
-  "additional_tooltips": [
-    {
-      "id": "MonsterEtherealSeelie.roomModifiers0.additionalTooltips0",
-      "descriptions": {
-        "key": "CardTraitMagicPower_TooltipText"
-      },
-      "titles": {
-        "key": "CardTraitMagicPower_TooltipTitle"
-      }
     }
   ]
 }

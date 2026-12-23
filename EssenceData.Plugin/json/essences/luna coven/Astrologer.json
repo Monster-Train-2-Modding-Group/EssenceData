@@ -59,6 +59,7 @@
       "id": "MonsterAstrologer.triggers0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@AstrologerAttackUpgrade"
     }
   ]

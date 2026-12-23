@@ -74,6 +74,7 @@
       "id": "MonsterHeroInTraining.triggers0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "valor",
@@ -85,6 +86,7 @@
       "id": "MonsterHeroInTraining.triggers1.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "buff",

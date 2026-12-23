@@ -44,6 +44,7 @@
       "id": "BountyStalkerSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@Plus4AttackScalable",
       "param_int_3": 1,
       "param_bool": true

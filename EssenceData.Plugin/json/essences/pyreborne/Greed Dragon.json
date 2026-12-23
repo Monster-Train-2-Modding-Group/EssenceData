@@ -61,22 +61,8 @@
       "id": "MonsterGreedDragon.triggers0.effects0",
       "name": "CardEffectAddCardUpgradeToUnitsPerDragonsHoard",
       "target_mode": "self",
-      "param_upgrade": "@GreedDragonSynthesisSpawn_Upgrade",
-      "additional_tooltips": [
-        "@MonsterGreedDragon.triggers0.effects0.additionalTooltips0"
-      ]
-    }
-  ],
-  "additional_tooltips": [
-    {
-      "id": "MonsterGreedDragon.triggers0.effects0.additionalTooltips0",
-      "descriptions": {
-        "key": "HudTooltip_DragonsHoardInactive_Body"
-      },
-      "titles": {
-        "key": "HudTooltip_DragonsHoard_Title"
-      },
-      "style": "default"
+      "target_team": "monsters",
+      "param_upgrade": "@GreedDragonSynthesisSpawn_Upgrade"
     }
   ]
 }

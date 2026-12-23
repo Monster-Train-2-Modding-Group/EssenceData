@@ -10,16 +10,16 @@
     {
       "id": "MonsterVengefulSwordmaidenSynthesis",
       "descriptions": {
-        "english": "+[bonusdamage][attack], +[bonushp][health], and '[equipped]: Gain [valor] [charactertrigger0.effect0.status0.power].'",
-        "french": "+[bonusdamage][attack], +[bonushp][health] et « [equipped]: Octroie [valor] [charactertrigger0.effect0.status0.power] ».",
-        "german": "+[bonusdamage][attack], +[bonushp][health] und „[equipped]: Erhalte [valor] [charactertrigger0.effect0.status0.power]“.",
-        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[equipped]: Дает [charactertrigger0.effect0.status0.power] х[valor]».",
-        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[equipped]: Recebe [valor] [charactertrigger0.effect0.status0.power]'.",
-        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[equipped]: 获得 [valor] [charactertrigger0.effect0.status0.power]”。",
-        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[equipped]: Añade [valor] [charactertrigger0.effect0.status0.power]».",
-        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[equipped]: 獲得[valor][charactertrigger0.effect0.status0.power]」。",
-        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[equipped]: [valor] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
-        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[equipped]: [valor] [charactertrigger0.effect0.status0.power]を得る」。"
+        "english": "+[bonusdamage][attack], +[bonushp][health], and '[EssenceData_artificer]: Gain [valor] [charactertrigger0.effect0.status0.power].'",
+        "french": "+[bonusdamage][attack], +[bonushp][health] et « [EssenceData_artificer]: Octroie [valor] [charactertrigger0.effect0.status0.power] ».",
+        "german": "+[bonusdamage][attack], +[bonushp][health] und „[EssenceData_artificer]: Erhalte [valor] [charactertrigger0.effect0.status0.power]“.",
+        "russian": "+[bonusdamage][attack], +[bonushp][health] и «[EssenceData_artificer]: Дает [charactertrigger0.effect0.status0.power] х[valor]».",
+        "portuguese": "+[bonusdamage][attack], +[bonushp][health] e '[EssenceData_artificer]: Recebe [valor] [charactertrigger0.effect0.status0.power]'.",
+        "chinese": "+[bonusdamage][attack]，+[bonushp][health]，“[EssenceData_artificer]: 获得 [valor] [charactertrigger0.effect0.status0.power]”。",
+        "spanish": "+[bonusdamage][attack], +[bonushp][health] y «[EssenceData_artificer]: Añade [valor] [charactertrigger0.effect0.status0.power]».",
+        "chinese_traditional": "+[bonusdamage][attack]、+[bonushp][health]和「[EssenceData_artificer]: 獲得[valor][charactertrigger0.effect0.status0.power]」。",
+        "korean": "+[bonusdamage][attack], +[bonushp][health] 및 “[EssenceData_artificer]: [valor] [charactertrigger0.effect0.status0.power] 효과를 획득합니다”.",
+        "japanese": "+[bonusdamage][attack]、+[bonushp][health]、および「[EssenceData_artificer]: [valor] [charactertrigger0.effect0.status0.power]を得る」。"
       },
       "bonus_hp": 10,
       "bonus_damage": 10,
@@ -45,7 +45,7 @@
         "korean": "[valor] [effect0.status0.power] 효과를 획득합니다.",
         "japanese": "[valor] [effect0.status0.power]を得る。"
       },
-      "trigger": "on_equipment_added",
+      "trigger": "on_equipment_added_to_any",
       "effects": [
         "@MonsterVengefulSwordmaiden.triggers1.effects0"
       ]
@@ -56,6 +56,7 @@
       "id": "MonsterVengefulSwordmaiden.triggers1.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "valor",

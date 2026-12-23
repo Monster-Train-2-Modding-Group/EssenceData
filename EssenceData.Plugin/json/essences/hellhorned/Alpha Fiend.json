@@ -38,6 +38,7 @@
       "id": "AlphaFiendSynthesis.triggerUpgrades0.effects0",
       "name": "CardEffectAddTempCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@AlphaFiendSynthesisTrigger"
     }
   ],

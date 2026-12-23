@@ -60,6 +60,7 @@
       "rarity": "common",
       "class": "ClassUnderlegion",
       "effects": [
+        "@MonsterTruffles.unitAbility.effects1",
         "@MonsterTruffles.unitAbility.effects0"
       ],
       "cooldown": 2,
@@ -92,10 +93,17 @@
   ],
   "effects": [
     {
+      "id": "MonsterTruffles.unitAbility.effects1",
+      "name": "CardEffectRemoveEquipment",
+      "target_mode": "self",
+      "target_team": "monsters"
+    },
+    {
       "id": "MonsterTruffles.unitAbility.effects0",
       "name": "CardEffectGrantEquipmentFromPool",
       "target_mode": "self",
-      "param_card_pool": "FreeEquipmentMutatorPool"
+      "target_team": "monsters",
+      "param_card_pool": "RedCrownEquipmentPool"
     }
   ]
 }

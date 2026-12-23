@@ -2,6 +2,21 @@
   "$schema": "https://github.com/Monster-Train-2-Modding-Group/Trainworks-Reloaded/releases/latest/download/schema.json",
   "replacement_texts": [
     {
+      "key": "artificer",
+      "texts": {
+        "english": "<b>Artificer</b>",
+        "french": "<b>Artificier</b>",
+        "german": "<b>Werkmeister</b>",
+        "russian": "<b>Изобретатель</b>",
+        "portuguese": "<b>Artífice</b>",
+        "chinese": "<b>巧匠</b>",
+        "spanish": "<b>Artífice</b>",
+        "chinese_traditional": "<b>工匠</b>",
+        "korean": "<b>기술자</b>",
+        "japanese": "<b>職人</b>"
+      }
+    },
+    {
       "key": "inspire",
       "texts": {
         "english": "<b>Inspire</b>",

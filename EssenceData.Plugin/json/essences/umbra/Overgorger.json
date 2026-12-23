@@ -39,6 +39,7 @@
       "id": "MonsterEpicureSynthesis.characterTriggerUpgrades0.effects0",
       "name": "CardEffectAddCardUpgradeToUnits",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_upgrade": "@Plus1AttackScalable",
       "param_int_3": 1,
       "param_bool": true

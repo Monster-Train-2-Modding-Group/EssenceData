@@ -62,21 +62,8 @@
       "id": "MonsterScornedAngel.triggers0.effects0",
       "name": "CardEffectAddCardUpgradeToUnitPerDevotionLevel",
       "target_mode": "self",
-      "param_upgrade": "@DarkInitiate_Upgrade",
-      "additional_tooltips": [
-        "@MonsterScornedAngel.triggers0.effects0.additionalTooltips0"
-      ]
-    }
-  ],
-  "additional_tooltips": [
-    {
-      "id": "MonsterScornedAngel.triggers0.effects0.additionalTooltips0",
-      "descriptions": {
-        "key": "DevotionLevel_TooltipText"
-      },
-      "titles": {
-        "key": "DevotionLevel_TooltipTitle"
-      }
+      "target_team": "monsters",
+      "param_upgrade": "@DarkInitiate_Upgrade"
     }
   ]
 }

@@ -61,6 +61,7 @@
       "id": "MonsterTwistedAssistant.graftedEquipment.effects0.paramCardUpgradeData.triggerUpgrades0.effects0",
       "name": "CardEffectAddStatusEffect",
       "target_mode": "self",
+      "target_team": "monsters",
       "param_status_effects": [
         {
           "status": "buff",
