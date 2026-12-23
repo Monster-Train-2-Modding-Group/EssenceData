@@ -1,3 +1,6 @@
+## V0.3.1
+- Released too early, this mod requires Conductor 0.6.2 which wasn't avaiable when 0.3.0 was released. (Should fix missing effects).
+
 ## V0.3.0
 - Essences for all MT2 units through Punished DLC have now been added.
 - Fix Ember increase essences broken by 0.2.3
