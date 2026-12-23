@@ -1,3 +1,7 @@
+## V0.3.0
+- Essences for all MT2 units through Punished DLC have now been added.
+- Fix Ember increase essences broken by 0.2.3
+
 ## V0.2.3
 - Essences are now translated to all of the natively supported languages for MT2.
 - Some slight adjustments made to specific Essences. Molluscmage uses Conduit, Demonfiend gets Trample
